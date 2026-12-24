@@ -1,263 +1,72 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     ABISHEK N — GitHub Profile README (modern edition)
-     Drop into your profile repo: Abishek-0412/Abishek-0412 → README.md
-     ═══════════════════════════════════════════════════════════════ -->
+<img src="assets/header.svg" width="100%" alt="Abishek N, Full Stack Developer and Developer Lead" />
 
-<div align="center">
-
-<img width="100%" src="https://readmeforge.natrajx.in/api/header?name=Abishek%20N&amp;title=Full%20Stack%20%26%20AI%20Systems%20Engineer&amp;tagline=Learn%20%E2%86%92%20Build%20%E2%86%92%20Improve%20%E2%86%92%20Repeat&amp;style=wave-flow&amp;metal=electric&amp;animated=true&amp;particles=true&amp;v=20261012c" alt="Abishek N — Full Stack &amp; AI Systems Engineer" />
-
-<a href="https://github.com/Abishek-0412">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=640&lines=Developer+Lead+%40+Brightspot;Real-time+systems+%C2%B7+APIs+%C2%B7+Databases;Observability+that+actually+helps;AI+agents+that+do+real+work;Learn+%E2%86%92+Build+%E2%86%92+Improve+%E2%86%92+Repeat" alt="Typing intro" />
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/Developer%20Lead-Brightspot-7C3AED?style=flat-square&labelColor=0D0221" alt="Developer Lead at Brightspot" />
-  <img src="https://img.shields.io/badge/Experience-4%2B%20years-A855F7?style=flat-square&labelColor=0D0221" alt="4+ years experience" />
-  <img src="https://img.shields.io/badge/Based%20in-Coimbatore%2C%20IN-58A6FF?style=flat-square&labelColor=0D0221" alt="Based in Coimbatore, India" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborate-22C55E?style=flat-square&labelColor=0D0221" alt="Open to collaborate" />
+<p align="center">
+<a href="https://abishek-n.netlify.app/"><img src="assets/links/portfolio.webp" height="41" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/abishek-n-487a54218/"><img src="assets/links/linkedin.webp" height="41" alt="LinkedIn" /></a>
+<a href="https://x.com/AbishekN0412"><img src="assets/links/x.webp" height="41" alt="X / Twitter" /></a>
+<a href="mailto:abishekn0412@gmail.com"><img src="assets/links/email.webp" height="41" alt="Email" /></a>
 </p>
 
-<p>
-  <a href="https://abishek-n.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abishek-n-487a54218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/AbishekN0412"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:abishekn0412@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+I build web apps, developer tools and mobile apps that stay fast and keep people's data their own. Lately that means giving AI coding agents a shared memory, and rules they can't skip.
+
+## Projects
+
+<p align="center">
+<a href="https://vayalmate.netlify.app/"><img src="assets/projects/vayalmate.svg" width="410" alt="VayalMate: a farm guide and shop for South India, in 3D" /></a>
+<a href="https://3000-agrirgyuzstm54evqopbjvphzu.instabox.tech"><img src="assets/projects/issuefold.svg" width="410" alt="Issuefold: a fast issue tracker for your own server" /></a>
+<a href="https://abishek-0412.github.io/Keelson/"><img src="assets/projects/keelson.svg" width="410" alt="Keelson: one memory for every coding agent" /></a>
+<a href="https://github.com/Abishek-0412/Rulewarden"><img src="assets/projects/rulewarden.svg" width="410" alt="Rulewarden: rules for AI agents, checked on every commit" /></a>
+<a href="https://github.com/Abishek-0412/AV_chat"><img src="assets/projects/av-chat.svg" width="410" alt="AV Chat: private chat that keeps nothing on disk" /></a>
+<a href="https://github.com/Abishek-0412/vocky_call"><img src="assets/projects/vockycall.svg" width="410" alt="VockyCall: voice calls over WiFi and Bluetooth, offline" /></a>
 </p>
 
-</div>
+- **VayalMate** is an animated farming site where 3D crops open layer by layer. It covers 34 crops with Tamil names, companion planting and a soil lab. [Live demo](https://vayalmate.netlify.app/) · [Code](https://github.com/Abishek-0412/vayalmate)
+- **Issuefold** is a keyboard-first issue tracker with list and board views and passwordless sign-in. It runs as one Docker container beside your own PostgreSQL. [Website](https://3000-agrirgyuzstm54evqopbjvphzu.instabox.tech)
+- **Keelson** is a desktop app that gives Claude Code, Codex and Cursor the same project memory. Agents propose decisions and a person accepts or rejects them. [Website](https://abishek-0412.github.io/Keelson/) · [Download](https://github.com/Abishek-0412/Keelson/releases/latest) · [Code](https://github.com/Abishek-0412/Keelson)
+- **Rulewarden** checks your project's rules in a git hook, in CI and inside the agent's own loop, so a broken rule stops the commit. [npm](https://www.npmjs.com/package/rulewarden) · [Code](https://github.com/Abishek-0412/Rulewarden)
+- **AV Chat** is an end-to-end encrypted Android messenger. Messages live in memory and clear when the app closes. [Code](https://github.com/Abishek-0412/AV_chat)
+- **VockyCall** makes group and one-to-one calls between Android phones with no internet, SIM or server. [Code](https://github.com/Abishek-0412/vocky_call)
 
-<br/>
+Try Rulewarden in any git project:
 
-> [!NOTE]
-> **I build systems that stay fast, consistent and observable under load — and put AI agents to work inside them.**
-
-<br/>
-
-## ⚡ At a glance
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-```ts
-const abishek = {
-  role:       "Full Stack Developer · Developer Lead",
-  company:    "Brightspot Technology Solutions",
-  experience: "4+ years",
-  education:  "M.Sc B.Ed — Computer Science",
-  location:   "Coimbatore, India",
-
-  domains:  ["E-commerce", "SaaS", "B2B", "AI"],
-  loves:    ["clean architecture", "fast queries", "good traces"],
-  mantra:   "Learn → Build → Improve → Repeat",
-};
+```bash
+npm install --save-dev rulewarden
+npx rulewarden init           # creates rulewarden.yaml
+npx rulewarden hook install   # checks every commit
 ```
 
-</td>
-<td width="45%" valign="top">
+## Stack
 
-🔭 &nbsp;Leading delivery on **real-time commerce & payment systems**
+<p align="center">
+<img src="assets/stack/frontend.svg" width="410" alt="Frontend: React, TypeScript, Redux, Zustand, Tailwind CSS, Flutter, Playwright" />
+<img src="assets/stack/backend.svg" width="410" alt="Backend and data: Node.js, Express, Go, Python, GraphQL, WebSockets, PostgreSQL, MongoDB" />
+<img src="assets/stack/ai.svg" width="410" alt="AI and agents: LangGraph, LangChain, PyTorch, MCP" />
+<img src="assets/stack/cloud.svg" width="410" alt="Cloud and observability: AWS, Terraform, Docker, OpenTelemetry, Datadog, Flipt" />
+</p>
 
-🤖 &nbsp;Building **LLM agents** with LangGraph & LangChain
+## How I work
 
-☁️ &nbsp;Working toward **AWS Solutions Architect** certification
+| Focus | In practice |
+|---|---|
+| **APIs and real-time** | REST, GraphQL, WebSockets, secure validation |
+| **Performance** | Query tuning, indexing, caching |
+| **Reliability** | Concurrency control, idempotency, retries |
+| **Observability** | Distributed tracing, central logs, alerting, feature flags |
+| **Security** | SQL injection prevention, rate limiting, bot mitigation |
+| **AI engineering** | LLM pipelines, agent frameworks, prompt design |
+| **Leadership** | Sprint planning, code reviews, mentoring |
 
-📈 &nbsp;Tuned queries & indexes for **up to 40% faster** data retrieval
+I hold an M.Sc B.Ed in Computer Science and am working toward the AWS Solutions Architect certification.
 
-💬 &nbsp;Ask me about **APIs, Postgres, observability, AI tooling**
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🍷 Corksy
-**Multi-site wine e-commerce + POS**
-
-- Real-time inventory sync across online & POS
-- Cart-hold reservations that stop overselling
-- Multi-provider payments, RBAC, event-driven orders
-
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![WebSockets](https://img.shields.io/badge/-WebSockets-0D0221?style=flat-square&logo=socketdotio&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 aRa
-**AI agent platform**
-
-- Agents that generate SRDs & test cases
-- Structured product description generation
-- Reusable prompt frameworks across teams
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LLMs](https://img.shields.io/badge/-LLMs-7C3AED?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💍 SpotMI
-**Matrimony platform — web & mobile**
-
-- Led end-to-end delivery in one month
-- GraphQL APIs + Flutter iOS / Android apps
-- Encrypted chat & image validation
-
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎁 Incentive Fox
-**Referral, rewards & B2B platform**
-
-- QR referrals + loyalty campaigns
-- SVS & Tango gift-card fulfillment
-- FTP batch pipelines with reconciliation
-
-![AngularJS](https://img.shields.io/badge/-AngularJS-E23237?style=flat-square&logo=angularjs&logoColor=white)
-![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![REST](https://img.shields.io/badge/-REST%20APIs-0D0221?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 👁️ Retina Watch &nbsp;·&nbsp; <sub>AI medical imaging</sub>
-Retina condition detection models with preprocessing & training pipelines for real-time predictive analysis. &nbsp;
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,redux,ts,js,html,css,tailwind,bootstrap,angular,flutter&perline=10" alt="Frontend stack" />
-
-**Backend & Data**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,go,python,graphql,postgres,mysql,mongodb,pytorch&perline=10" alt="Backend and data stack" />
-
-**Cloud & Tooling**<br/>
-<img src="https://skillicons.dev/icons?i=aws,terraform,git,github,linux,vscode&perline=10" alt="Cloud and tooling stack" />
-
-<br/>
-
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![SQS](https://img.shields.io/badge/SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white)
-![Step Functions](https://img.shields.io/badge/Step%20Functions-E7157B?style=flat-square&logo=amazonaws&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
-![Flipt](https://img.shields.io/badge/Flipt-7C3AED?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=flat-square&logo=linear&logoColor=white)
-
-**AI-assisted workflow** &nbsp;
-![Claude CLI](https://img.shields.io/badge/Claude%20CLI-D97757?style=flat-square&logo=claude&logoColor=white)
-![Codex CLI](https://img.shields.io/badge/Codex%20CLI-000000?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
-
-</div>
-
-<br/>
-
-## 🧠 How I Engineer
-
-| | Focus | In practice |
-|:-:|---|---|
-| ⚙️ | **APIs & real-time** | REST, GraphQL, WebSockets, secure validation |
-| 🗄️ | **Performance** | Query tuning, indexing, caching, efficient data access |
-| 🔒 | **Reliability** | Concurrency control, idempotency, retries, fault tolerance |
-| 🔭 | **Observability** | Distributed tracing, centralized logs, Datadog alerting, feature flags |
-| ☁️ | **Cloud & delivery** | AWS serverless, Terraform, CI/CD pipelines |
-| 🛡️ | **Security** | SQL-injection prevention, rate limiting, WAF, bot mitigation |
-| 🤖 | **AI engineering** | LLM pipelines, agent frameworks, prompt design, automation |
-| 🤝 | **Leadership** | Sprint planning in Linear, code reviews, mentoring |
-
-<br/>
-
-## 🛤️ Journey
-
-```diff
-+ 2022 — Now    Full Stack Developer → Developer Lead · Brightspot Technology Solutions
-!               Real-time payment sync · duplicate-transaction guards · 40% faster queries
-!               OpenTelemetry + Datadog + Flipt rollout · mentoring the team
-@@ In progress   AWS Certified Solutions Architect @@
-# 2022          M.Sc B.Ed — Computer Science · Govt. College of Arts and Science, Coimbatore
-```
-
-<br/>
-
-## 📊 GitHub Pulse
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-henna-six-20.vercel.app/api?username=Abishek-0412&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&bg_color=0D0221&title_color=A855F7&icon_color=7C3AED&text_color=C4B5FD" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats-henna-six-20.vercel.app/api/top-langs/?username=Abishek-0412&layout=compact&hide_border=true&langs_count=8&bg_color=0D0221&title_color=A855F7&text_color=C4B5FD" alt="Top languages" />
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Abishek-0412&hide_border=true&background=0D0221&stroke=4C1D95&ring=7C3AED&fire=A855F7&currStreakNum=FFFFFF&sideNums=C4B5FD&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B5CF6" alt="Contribution streak" />
+## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abishek-0412/Abishek-0412/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abishek-0412/Abishek-0412/output/pacman-contribution-graph.svg">
-  <img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Abishek-0412/Abishek-0412/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abishek-0412/Abishek-0412/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Abishek-0412/Abishek-0412/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my contribution graph" />
 </picture>
 
-</div>
+## Say hello
 
-<br/>
+I'm always up for a conversation about scalable systems, developer tools and AI agents. Email me at [abishekn0412@gmail.com](mailto:abishekn0412@gmail.com).
 
-## 🤝 Let's Build Something
-
-<div align="center">
-
-I'm always up for conversations about **scalable systems, developer tooling and AI agents**.<br/>
-The fastest way to reach me is email or LinkedIn — or explore more of my work on my portfolio.
-
-<br/>
-
-<a href="https://abishek-n.netlify.app/"><img src="https://img.shields.io/badge/Visit-abishek--n.netlify.app-58A6FF?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0D0221" alt="Visit portfolio" /></a>
-<a href="mailto:abishekn0412@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-abishekn0412%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0221" alt="Email Abishek" /></a>
-
-</div>
-
-<div align="center">
-
-<img width="100%" src="https://readmeforge.natrajx.in/api/footer?text=Learn%20%E2%86%92%20Build%20%E2%86%92%20Improve%20%E2%86%92%20Repeat&amp;style=wave-flow&amp;metal=electric&amp;v=20261012" alt="Footer" />
-
-<img src="https://komarev.com/ghpvc/?username=Abishek-0412&amp;style=flat-square&amp;color=7C3AED&amp;label=profile+views&amp;v=20261012" alt="Profile views" />
-
-<sub><b>Learn → Build → Improve → Repeat</b></sub>
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Learn, build, improve, repeat" />
